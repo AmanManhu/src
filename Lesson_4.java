@@ -1,6 +1,7 @@
 import java.util.Random;
 
 public class Lesson_4 {
+    // Hi sensei
     public static Random random = new Random();
     public static int bossHealth = 500;
     public static int bossDamage = 50;
